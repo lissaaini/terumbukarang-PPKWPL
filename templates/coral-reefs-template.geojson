@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TRB-01",
+        "name": "Hamparan Terumbu Mentawai",
+        "province": "Sumatera Barat",
+        "regency": "Kab. Kep. Mentawai",
+        "areaHa": 18420,
+        "reefType": "Terumbu Tepi",
+        "condition": "Baik",
+        "protection": 61
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.72,
+              -2.78
+            ],
+            [
+              99.08,
+              -1.72
+            ],
+            [
+              99.72,
+              -1.28
+            ],
+            [
+              100.35,
+              -1.85
+            ],
+            [
+              100.18,
+              -2.74
+            ],
+            [
+              99.46,
+              -3.22
+            ],
+            [
+              98.72,
+              -2.78
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

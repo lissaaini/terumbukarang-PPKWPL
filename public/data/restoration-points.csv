@@ -1,0 +1,68 @@
+id;name;Tahun;Kabupaten/Kota;Provinsi;Y;X;Luas Penanaman (m2);Jumlah Media;Jenis Media;Jumlah bibit;Jenis bibit;Remarks
+PML-001;Perairan Pulau Lengkuas, Tanjung Kalayang Kabupaten Belitung;2016;Kabupaten Belitung;Bangka Belitung;-2.511813;107.66163;216;50 Meja besi;RAK BETON;700;fragmen karang;Data Pemulihan_Fix.csv
+PML-002;Perairan Pantai Pelabuh Dalem Dusun Tuing Desa Mapur Kecamatan Riau Silip Kabupaten Bangka;2016;Kabupaten Bangka;Bangka Belitung;-1.5945;106.0366;9;60 Meja beton;RAK BETON;840;fragmen karang;Data Pemulihan_Fix.csv
+PML-003;Perairan Dusun Jenggala Desa Tanjung Kabupaten Lombok Utara;2016;Kabupaten Lombok Utara;Nusa Tenggara Barat;-8.3882;116.0641;200;60 Beton pyramid;ARTIFICIAL PATCH REEF;840;fragmen karang;Data Pemulihan_Fix.csv
+PML-004;Perairan Pulau Pramuka dan Pulau Panggang Kepulauan Seribu;2016;Kabupaten Kepulauan Seribu;DKI Jakarta;-5.7579;106.6168;200;60 Meja beton;RAK BETON;540;fragmen karang;Data Pemulihan_Fix.csv
+PML-005;Perairan Desa Batu Capeu Kecamatan Amahusu Kota Ambon;2016;Kota Ambon;Maluku;-3.7259;128.1266;60;60 Meja beton;RAK BETON;540;fragmen karang;Data Pemulihan_Fix.csv
+PML-006;Telaga Nita Perairan Kelurahan Sulamadaha Kecamatan Ternate Barat Kota Ternate;2016;Kota Ternate;Maluku Utara;0.8599;127.3156;60;60 Meja beton;RAK BETON;840;fragmen karang;Data Pemulihan_Fix.csv
+PML-007;Perairan Kelurahan Kayumalue Pajeko Kabupaten Palu;2016;Kota Palu;Sulawesi Tengah;0.7004;119.7774;200;60 Meja beton;RAK BETON;540;fragmen karang;Data Pemulihan_Fix.csv
+PML-008;Perairan Kecamatan Lembeh Utara Posokan Kabupaten Bitung;2016;Kota Bitung;Sulawesi Utara;1.4749;125.2897;200;60 Meja beton;RAK BETON;854;fragmen karang;Data Pemulihan_Fix.csv
+PML-009;Perairan Kabonga Kecil Palu;2017;Kota Palu;Sulawesi Tengah;0.7004;119.7774;400;100 Meja rak beton;RAK BETON;1000;fragmen karang;Data Pemulihan_Fix.csv
+PML-010;Perairan Pulau Pahawang Pesawaran;2017;Kabupaten Pesawaran;Lampung;-5.6789;105.2369;100;Meja Beton;RAK BETON;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-011;Perairan Pulau Bonetambung Makassar;2018;Kota Makassar;Sulawesi Selatan;-5.0358;119.3558;1300;550 spider;WEB SPIDER;12000;fragmen karang;Data Pemulihan_Fix.csv
+PML-012;Perairan Pulau Papagarang Labuan Bajo Manggarai Barat;2018;Kabupaten Manggarai Barat;Nusa Tenggara Timur;-8.568;119.7159;900;Meja Rak Beton;RAK BETON;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-013;Perairan Desa Botutonuo Bone Bolango;2018;Kabupaten Bone Bolango;Gorontalo;0.4194;123.1038;1300;250 Meja Rak beton;RAK BETON;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-014;Perairan Desa Sombu Pulau Wangi Wangi Wakatobi;2019;Kabupaten Wakatobi;Sulawesi Tenggara;-5.2704;123.5184;1480;370 spider;WEB SPIDER;7920;fragmen karang;Data Pemulihan_Fix.csv
+PML-015;Perairan Teluk Bumbang Desa Bumbang Lombok Tengah;2019;Kabupaten Lombok Tengah;Nusa Tenggara Barat;-8.9225;116.3684;60;60 Meja Rak Beton;RAK BETON;1080;fragmen karang;Data Pemulihan_Fix.csv
+PML-016;Perairan Pulau Menjangan Kecil Kepulauan Karimun Jawa;2019;Kabupaten Jepara;Jawa Tengah;-5.8842;110.4904;38.4;12 Artificial Patch Reef;ARTIFICIAL PATCH REEF;1920;fragmen karang;Data Pemulihan_Fix.csv
+PML-017;Perairan Dusun Luk, Desa Sambik Bangkol, Kecamatan Gangga, Kabupaten Lombok Utara;2020;Kabupaten Lombok Utara;Nusa Tenggara Barat;-8.28081;116.21939;559;72 rak beton;RAK BETON;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-018;Perairan Kota Banteng, Kabupaten Selayar;2020;Kabupaten Kepulauan Selayar;Sulawesi Selatan;-6.10561;120.43311;720;150 web spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-019;Perairan pantai Kastela dan Desa Tobololo, Kota Ternate;2020;Kota Ternate;Maluku Utara;0.76111;127.30639;520;150 web spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-020;Perairan Desa Pengudang, Kecamatan Teluk Sebong, Kabupaten Bintan;2021;Kabupaten Bintan;Kepulauan Riau;1.17947;104.49911;476;119 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-021;Perairan Laut Maratua, Kabupaten Berau;2021;Kabupaten Berau;Kalimantan Timur;2.18889;118.59969;384;80 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-022;Perairan Pantai Kastela, Kota Ternate;2021;Kota Ternate;Maluku Utara;0.76111;127.30639;480;120 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-023;Perairan Dusun Eri, Desa Air Louw, Kecamatan Nusaniwe, Kota Ambon;2021;Kota Ambon;Maluku;-3.7455;128.12936;540;135 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-024;Perairan Kabupaten Sampang, Madura;2022;Kabupaten Sampang;Jawa Timur;-7.20092;114.04619;420;130 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-025;Perairan Kota Makasar;2022;Kota Makassar;Sulawesi Selatan;-5.037;119.27403;430;127 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-026;Perairan Kecamatan Maumere, Kabupaten Sikka;2022;Kabupaten Sikka;Nusa Tenggara Timur;-8.62425;122.29519;130;130 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-027;Perairan Kota Ternate;2022;Kota Ternate;Maluku Utara;0.76111;127.30639;298;90 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-028;Perairan Kota Gorontalo;2022;Kota Gorontalo;Gorontalo;0.44577;123.1227;540;85 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-029;Perairan Desa Obel – obel Kec. Sambelia Lombok Timur;2023;Kabupaten Lombok Timur;Nusa Tenggara Barat;-8.25714;116.54213;2992;140 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-030;Perairan Kabupaten Pulau Morotai, Halmahera Utara;2023;Kabupaten Pulau Morotai;Maluku Utara;-2.00913;128.27786;430;140 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-031;Perairan Pulau Tikus, Kota Bengkulu;2023;Kota Bengkulu;Bengkulu;-3.83222;102.17836;3500;90 spider;WEB SPIDER;1040;Belum tersedia;Data Pemulihan_Fix.csv
+PML-032;Perairan Pulau Wangi - wangi, Kabupaten Wakatobi;2023;Kabupaten Wakatobi;Sulawesi tenggara;-5.26283;123.51759;14206;100 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-033;Perairan Kampung Sauwandarek, Distrik Meos Mansar, Raja Ampat (Aqua Blu);2023;Kabupaten Raja Ampat;Papua Barat Daya;-0.59036;130.60231;100;90 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-034;Perairan Kelurahan Kepicut Kec. Sijuk Kab. Belitung;2023;Kabupaten Belitung;Kepulauan Bangka Belitung;-2.55472;107.65028;600;360 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-035;Perairan Desa Buku Limau, Kec. Manggar Kab. Belitung Timur;2023;Kabupaten Belitung Timur;Kepulauan Bangka Belitung;-2.81306;108.40056;20000;360 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-036;Perairan Desa Buku Limau, Kec. Manggar Kab. Belitung Timur;2023;Kabupaten Belitung Timur;Kepulauan Bangka Belitung;-2.81;108.40556;20000;360 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-037;Perairan Desa Buku Limau, Kec. Manggar Kab. Belitung Timur;2023;Kabupaten Belitung Timur;Kepulauan Bangka Belitung;-2.84028;108.39306;20000;360 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-038;Perairan Lhoknga, Aceh Besar;2023;Kabupaten Aceh Besar;Aceh;5.48117;95.23044;1308.65;300 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-039;Perairan Paiton, Probolinggo;2023;Kabupaten Probolinggo;Jawa Timur;-7.70077;113.5738;1023;145 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-040;Perairan Desa Bajopulo Kec. Sape, Bima;2023;Kabupaten Bima;Nusa Tenggara Barat;-8.58163;119.04668;1600;130 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-041;Perairan Desa Gumantar, Kecamatan Kayangan, Lombok Utara;2023;Kabupaten Lombok Utara;Nusa Tenggara Barat;-8.24212;116.2721;1997;140 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-042;Perairan Pulau Dedap, Kota Batam;2023;Kota Batam;Kepulauan Riau;1.13336;103.85596;54.0384;130 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-043;Perairan Pulau Galang Kecil, Kota Batam;2023;Kota Batam;Kepulauan Riau;1.11414;103.83268;54.0384;130 spider;WEB SPIDER;0;Belum tersedia;Data Pemulihan_Fix.csv
+PML-044;Perairan Desa Botutonuo, Teluk Tomini, Kabupaten Bone Bolango;2024;Kabupaten Bone Bolango;Gorontalo;0.44533;123.12289;150;150 Unit Spider;WEB SPIDER;1050;fragmen karang;Data Pemulihan_Fix.csv
+PML-045;Perairan Desa Hatiwe Besar, Teluk Ambon Luar (TAL), Kota Ambon;2024;Kota Ambon;Maluku;-3.67844;128.13797;1500;116 Unit Spider;WEB SPIDER;1392;fragmen karang;Data Pemulihan_Fix.csv
+PML-046;Perairan Pulau Maratua, Kabupaten Berau;2024;Kabupaten Berau;Kalimantan Timur;2.20306;118.59019;112;75 Unit Spider;WEB SPIDER;750;fragmen karang;Data Pemulihan_Fix.csv
+PML-047;Perairan Tanjung Api Desa Labuan Kecamatan Ratolindo, Kabupaten Tojo Una Una;2024;Kabupaten Tojo Una-Una;Sulawesi Tengah;-0.83651;121.58827;834;100 Unit Spider;WEB SPIDER;1300;fragmen karang;Data Pemulihan_Fix.csv
+PML-048;Perairan Gusung Pulau Air, Kepulauan Seribu;2024;Kabupaten Kepulauan Seribu;DKI Jakarta;-5.76019;106.60495;500;150 Unit Spider;WEB SPIDER;2250;fragmen karang;Data Pemulihan_Fix.csv
+PML-049;Perairan Pulau Langkai, Kota Makassar;2024;Kota Makassar;Sulawesi Selatan;5.02784;119.09481;250;135 Unit Spider;WEB SPIDER;2025;fragmen karang;Data Pemulihan_Fix.csv
+PML-050;Perairan Desa Mekar (Sama Jaya) Kecamatan Soropia, Konawe;2024;Kabupaten Konawe;Sulawesi Tenggara;-3.93714;122.65396;2000;110 Unit Spider;WEB SPIDER;2000;fragmen karang;Data Pemulihan_Fix.csv
+PML-051;Perairan Desa Larantuka, Kecamatan Larantuka Kabupaten Flores Timur;2024;Kabupaten Flores Timur;Nusa Tenggara Timur;-8.34807;122.97811;4692;130 Unit Spider;WEB SPIDER;1560;fragmen karang;Data Pemulihan_Fix.csv
+PML-052;Perairan Gili Genting, Desa Bringsang Kecamatan Gili Genting, Kabupaten Sumenep;2024;Kabupaten Sumenep;Jawa Timur;-7.17709;113.91266;130;130 Unit Spider;WEB SPIDER;1560;fragmen karang;Data Pemulihan_Fix.csv
+PML-053;Perairan Desa Linau, Kecamatan Maje, Kabupaten Kaur;2024;Kabupaten Kaur;Bengkulu;-4.83981;103.41339;5039;110 Unit Spider;WEB SPIDER;13200;fragmen karang;Data Pemulihan_Fix.csv
+PML-054;Perairan Banjar Dinas Muntig Desa Tulamben, Kecamatan Kubu, Kabupaten Karangasem;2024;Kabupaten Karangasem;Bali;-8.29552;115.6125;4692;130 Unit Spider;WEB SPIDER;1560;fragmen karang;Data Pemulihan_Fix.csv
+PML-055;Perairan Desa Bira Tengah, Kabupaten Sampang;2024;Kabupaten Sampang;Jawa Timur;-6.88573;113.39496;65;65 Unit Spider;WEB SPIDER;780;fragmen karang;Data Pemulihan_Fix.csv
+PML-056;Dusun labu Bua Desa Pukat Kecamatan Utan, Kabupaten Sumbawa;2025;Kabupaten Sumbawa;Nusa Tenggara Barat;-8.37981;117.10077;1000;120 Unit Spider;WEB SPIDER;2250;fragmen karang;Data Pemulihan_Fix.csv
+PML-057;Perairan Pulau Enggano, Kabupaten Bengkulu Utara;2025;Kabupaten Bengkulu Utara;Bengkulu;-5.36996;102.34489;1000;80 Unit Spider;WEB SPIDER;960;fragmen karang;Data Pemulihan_Fix.csv
+PML-058;Perairan Pulau Bokori, Kabupaten Konawe;2025;Kabupaten Konawe;Sulawesi Tenggara;-3.95144;122.64683;2400;90 Unit Spider;WEB SPIDER;1159;fragmen karang;Data Pemulihan_Fix.csv
+PML-059;Perairan Pulau Bokori, Kabupaten Konawe;2025;Kabupaten Konawe;Sulawesi Tenggara;-3.95172;122.647;6400;160 Unit Spider;WEB SPIDER;1920;fragmen karang;Data Pemulihan_Fix.csv
+PML-060;Perairan Pulau Tidung, Kepulauan Seribu;2025;Kabupaten Kepulauan Seribu;DKI Jakarta;-5.8052;106.5176;530;160 Unit Spider;WEB SPIDER;2100;fragmen karang;Data Pemulihan_Fix.csv
+PML-061;Perairan Pulau Gosong, Kabupaten Indramayu;2025;Kabupaten Indramayu;Jawa Barat;-5.87128;108.4072;530;160 Unit Spider;WEB SPIDER;2100;fragmen karang;Data Pemulihan_Fix.csv
+PML-062;Perairan Gusung Toraja, Kecamatan Binuang, Kabupaten Polewali Mandar;2025;Kabupaten Polewali Mandar;Sulawesi Barat;-3.48347;119.38933;5163.11;150 Unit Spider;WEB SPIDER;1950;fragmen karang;Data Pemulihan_Fix.csv
+PML-063;Perairan Gusung Toraja, Kecamatan Binuang, Kabupaten Polewali Mandar;2025;Kabupaten Polewali Mandar;Sulawesi Barat;-3.48399;119.39049;5163.11;150 Unit Spider;WEB SPIDER;1950;fragmen karang;Data Pemulihan_Fix.csv
+PML-064;Perairan Pulau Panjang, Kabupaten Jepara;2025;Kabupaten Jepara;Jawa Tengah;-6.57406;110.63117;236.1;165 Unit Spider;WEB SPIDER;2145;fragmen karang;Data Pemulihan_Fix.csv
+PML-065;Perairan Pulau Maratua;2025;Kabupaten Berau;Kalimantan Timur;2.20306;118.59024;45;80 Unit Spider;WEB SPIDER;1000;fragmen karang;Data Pemulihan_Fix.csv
+PML-066;Perairan Desa Perlang, Kabupaten Bangka Tengah;2025;Kabupaten Bangka Tengah;Kepulauan Bangka Belitung;-2.48111;106.55;6700;120 Unit Spider;WEB SPIDER;1800;fragmen karang;Data Pemulihan_Fix.csv
+PML-067;Perairan Desa Perlang, Kabupaten Bangka Tengah;2025;Kabupaten Bangka Tengah;Kepulauan Bangka Belitung;-2.47889;106.54694;6700;120 Unit Spider;WEB SPIDER;1800;fragmen karang;Data Pemulihan_Fix.csv

@@ -1,0 +1,12 @@
+{
+  "label": "Empat layer data aktual",
+  "badge": "DATA AKTUAL",
+  "source": "Dataset kerusakan, pemulihan, habitat bentik NTB, dan observasi bleaching MERMAID",
+  "note": "seluruh layer menggunakan data unggahan aktual pengguna",
+  "files": {
+    "damage": "/data/damage-points.csv",
+    "restoration": "/data/restoration-points.csv",
+    "mermaid": "/data/mermaid-points.csv",
+    "reefs": "/data/coral-reefs.geojson.gz"
+  }
+}
